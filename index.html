@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chem Study — lessons &amp; focused review</title>
+<meta name="description" content="Short chemistry lessons with spaced-repetition quizzes: measurement, matter, atoms, nomenclature, and the mole.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M8 23 16 8l8 15' fill='none' stroke='%230f6b5c' stroke-width='2.4' stroke-linecap='round'/%3E%3Ccircle cx='8' cy='23' r='3.6' fill='%230f6b5c'/%3E%3Ccircle cx='16' cy='8' r='3.6' fill='%230f6b5c'/%3E%3Ccircle cx='24' cy='23' r='3.6' fill='%230f6b5c'/%3E%3C/svg%3E">
+<script>
+  try {
+    var s = JSON.parse(localStorage.getItem("chemstudy.v1"));
+    if (s && s.theme) document.documentElement.dataset.theme = s.theme;
+  } catch (e) {}
+</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <a class="brand" href="#/" aria-label="Chem Study home">
+    <svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 23 16 8l8 15" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><circle cx="8" cy="23" r="3.4" fill="currentColor"/><circle cx="16" cy="8" r="3.4" fill="currentColor"/><circle cx="24" cy="23" r="3.4" fill="currentColor"/></svg>
+    <span>Chem&nbsp;<strong>Study</strong></span>
+  </a>
+  <nav class="topnav">
+    <a href="#/" class="navlink">Topics</a>
+    <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle dark mode">
+      <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M19.4 4.6l-1.8 1.8M6.4 17.6l-1.8 1.8"/></svg>
+      <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13.5A8 8 0 1 1 10.5 4 6.5 6.5 0 0 0 20 13.5Z"/></svg>
+    </button>
+  </nav>
+</header>
+
+<main id="app" tabindex="-1"></main>
+
+<footer class="foot">
+  <span>Chem Study — five topics, short lessons, honest recall. Progress stays in this browser.</span>
+  <button class="linkbtn" id="resetAll" type="button">Reset all progress</button>
+</footer>
+
+<div id="modal" class="modal" hidden>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalText">
+    <p id="modalText"></p>
+    <div class="modal-actions">
+      <button class="btn ghost" id="modalNo" type="button">Keep going</button>
+      <button class="btn danger" id="modalYes" type="button">Confirm</button>
+    </div>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
